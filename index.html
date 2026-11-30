@@ -1,0 +1,481 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAUL BEGO - Official Website</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b0b0b;
+    color: white;
+    overflow-x: hidden;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    border-bottom: 1px solid #292929;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: 900;
+    color: #ff3434;
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #ff3434;
+}
+
+.hero {
+    min-height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+    background:
+      radial-gradient(circle at center, #361010 0%, #0b0b0b 65%);
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.tag {
+    display: inline-block;
+    background: #ff3434;
+    color: white;
+    padding: 9px 18px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: clamp(55px, 10vw, 105px);
+    font-weight: 1000;
+    line-height: 0.95;
+    letter-spacing: -5px;
+}
+
+h1 span {
+    color: #ff3434;
+}
+
+.subtitle {
+    color: #aaa;
+    margin-top: 25px;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.hero-image {
+    width: 230px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #ff3434;
+    margin: 35px auto 25px;
+    box-shadow: 0 0 40px #ff343455;
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 28px;
+    border: none;
+    border-radius: 8px;
+    background: #ff3434;
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    margin: 8px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    background: #d90000;
+    box-shadow: 0 5px 25px #ff343455;
+}
+
+.btn-dark {
+    background: #262626;
+}
+
+section {
+    padding: 85px 8%;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.section-title span {
+    color: #ff3434;
+}
+
+.description {
+    color: #999;
+    margin-bottom: 40px;
+    line-height: 1.7;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 850px;
+    margin: auto;
+}
+
+.stat-card {
+    background: #171717;
+    border: 1px solid #303030;
+    padding: 35px 15px;
+    border-radius: 15px;
+}
+
+.stat-card h2 {
+    font-size: 36px;
+    color: #ff3434;
+    margin-bottom: 12px;
+}
+
+.stat-card p {
+    color: #999;
+    font-size: 13px;
+}
+
+.roast-box {
+    max-width: 650px;
+    margin: auto;
+    padding: 35px 25px;
+    background: #171717;
+    border: 1px solid #383838;
+    border-radius: 18px;
+}
+
+.roast-result {
+    font-size: 22px;
+    font-weight: bold;
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1.5;
+    margin: 20px 0;
+    color: #ff5555;
+}
+
+.iq-number {
+    font-size: 75px;
+    font-weight: 900;
+    color: #ff3434;
+    margin: 20px;
+}
+
+.iq-label {
+    color: #999;
+}
+
+footer {
+    background: #111;
+    padding: 30px;
+    text-align: center;
+    color: #666;
+    border-top: 1px solid #292929;
+    font-size: 12px;
+}
+
+footer span {
+    color: #ff3434;
+}
+
+@media(max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 0 8px;
+        font-size: 12px;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    h1 {
+        letter-spacing: -3px;
+    }
+
+    section {
+        padding: 65px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">RAUL<span>BEGO.</span></div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#stats">Statistik</a>
+        <a href="#roasting">Roasting</a>
+        <a href="#iq">Tes IQ</a>
+    </nav>
+</header>
+
+<!-- HERO SECTION -->
+<div class="hero" id="home">
+    <div class="hero-content">
+
+        <div class="tag">
+            ?? WEBSITE RESMI PUSAT KEGOBLOKAN
+        </div>
+
+        <h1>
+            RAUL<br>
+            <span>BEGO.</span>
+        </h1>
+
+        <p class="subtitle">
+            Selamat datang di tempat di mana logika berakhir,
+            akal sehat menghilang, dan Raul menjadi pemeran utama.
+        </p>
+
+        <img
+            src="raul.jpg"
+            alt="Foto Raul"
+            class="hero-image"
+            onerror="this.src='https://placehold.co/400x400/222222/ff3434?text=FOTO+RAUL'"
+        >
+
+        <br>
+
+        <button class="btn"
+            onclick="document.getElementById('roasting').scrollIntoView()">
+            ?? MULAI ROASTING
+        </button>
+
+        <button class="btn btn-dark"
+            onclick="cekIQ()">
+            ?? CEK IQ RAUL
+        </button>
+
+    </div>
+</div>
+
+<!-- STATISTIK -->
+<section id="stats">
+
+    <h2 class="section-title">
+        STATISTIK <span>RAUL</span>
+    </h2>
+
+    <p class="description">
+        Data yang telah dikumpulkan oleh departemen penelitian
+        kebegoan internasional.
+    </p>
+
+    <div class="stats">
+
+        <div class="stat-card">
+            <h2>0%</h2>
+            <p>Logika yang terdeteksi</p>
+        </div>
+
+        <div class="stat-card">
+            <h2>999+</h2>
+            <p>Kesalahan dalam sehari</p>
+        </div>
+
+        <div class="stat-card">
+            <h2>8</h2>
+            <p>Potensi bikin bingung</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ROASTING -->
+<section id="roasting">
+
+    <h2 class="section-title">
+        RAUL <span>ROASTING CENTER</span> ??
+    </h2>
+
+    <p class="description">
+        Klik tombol di bawah untuk mendapatkan fakta
+        yang mungkin sulit diterima Raul.
+    </p>
+
+    <div class="roast-box">
+
+        <div style="font-size:45px">??</div>
+
+        <div class="roast-result" id="roastResult">
+            Siap menerima kenyataan, Raul?
+        </div>
+
+        <button class="btn" onclick="roasting()">
+            ROAST RAUL!
+        </button>
+
+    </div>
+
+</section>
+
+<!-- TES IQ -->
+<section id="iq">
+
+    <h2 class="section-title">
+        IQ <span>DETECTOR</span> ??
+    </h2>
+
+    <p class="description">
+        Sistem kecerdasan buatan sedang mencoba
+        memahami isi kepala Raul.
+    </p>
+
+    <div class="roast-box">
+
+        <div class="iq-number" id="iqNumber">?</div>
+
+        <p class="iq-label" id="iqLabel">
+            Belum ada hasil analisis.
+        </p>
+
+        <button class="btn" onclick="cekIQ()">
+            MULAI ANALISIS
+        </button>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>
+        © 2026 <span>RAUL BEGO CORPORATION</span>
+    </p>
+    <p style="margin-top:10px">
+        Dibuat dengan cinta, sedikit dendam, dan banyak kesabaran.
+    </p>
+    <p style="margin-top:8px">
+        Disclaimer: Website ini hanya untuk hiburan.
+    </p>
+</footer>
+
+<script>
+
+// KUMPULAN KALIMAT ROASTING
+const roastList = [
+
+    "Raul kalau mikir loading-nya lebih lama dari Windows 98. ??",
+
+    "Bukan kurang pintar, cuma otaknya sedang cuti tahunan.",
+
+    "Google saja bingung mencari logika dalam perkataan Raul.",
+
+    "Raul adalah bukti bahwa manusia bisa hidup tanpa membaca instruksi.",
+
+    "Kalau kebingungan adalah pekerjaan, Raul sudah jadi CEO.",
+
+    "Otak Raul bukan kosong, cuma sedang dalam mode hemat energi.",
+
+    "Raul kalau disuruh mikir, malah ngajak diskusi sama tembok.",
+
+    "Bahkan kalkulator pun menyerah memahami keputusan Raul.",
+
+    "Raul bukan NPC, tapi tutorial saja belum selesai.",
+
+    "Kalau logika dijual, Raul mungkin masih minta gratis ongkir."
+
+];
+
+let roastCount = 0;
+
+// FUNGSI ROASTING
+function roasting() {
+
+    const randomIndex = Math.floor(
+        Math.random() * roastList.length
+    );
+
+    document.getElementById("roastResult").innerText =
+        roastList[randomIndex];
+
+    roastCount++;
+
+}
+
+// FUNGSI CEK IQ
+function cekIQ() {
+
+    const iq = Math.floor(Math.random() * 51);
+
+    const number = document.getElementById("iqNumber");
+    const label = document.getElementById("iqLabel");
+
+    number.innerText = iq;
+
+    if (iq < 10) {
+        label.innerText =
+            "SYSTEM ERROR: Kecerdasan tidak terdeteksi ??";
+    }
+
+    else if (iq < 20) {
+        label.innerText =
+            "Raul sedang berjuang memahami realita.";
+    }
+
+    else if (iq < 30) {
+        label.innerText =
+            "Masih ada harapan, jangan menyerah.";
+    }
+
+    else {
+        label.innerText =
+            "Wah, hari ini Raul sedang beruntung!";
+    }
+
+}
+
+</script>
+
+</body>
+</html>
